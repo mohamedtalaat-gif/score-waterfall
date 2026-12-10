@@ -1,0 +1,9 @@
+[
+  { "name": "Example 1: no modifier bites", "pbpk_kpuu": 0.9, "fu_ratio": 1.1, "dlvo_v_total_kT": -0.05, "efflux_risk": "LOW", "lyso_risk": "LOW", "kpuu_ml": 0.6, "ci_low": 0.3, "ci_high": 1.0 },
+  { "name": "Example 2: an efflux substrate", "pbpk_kpuu": 1.2, "fu_ratio": 1.3, "dlvo_v_total_kT": -0.1, "efflux_risk": "HIGH", "lyso_risk": "LOW", "kpuu_ml": 0.15, "ci_low": 0.05, "ci_high": 0.4 },
+  { "name": "Example 3: lysosomal trapping", "pbpk_kpuu": 0.8, "fu_ratio": 1.0, "dlvo_v_total_kT": 0.02, "efflux_risk": "LOW", "lyso_risk": "HIGH", "kpuu_ml": 0.2, "ci_low": 0.1, "ci_high": 0.5 },
+  { "name": "Example 4: both penalties", "pbpk_kpuu": 0.9, "fu_ratio": 1.2, "dlvo_v_total_kT": -0.1, "efflux_risk": "HIGH", "lyso_risk": "HIGH", "kpuu_ml": 0.3, "ci_low": 0.1, "ci_high": 0.7 },
+  { "name": "Example 5: the ceiling cuts the physics value", "pbpk_kpuu": 3.5, "fu_ratio": 3.0, "dlvo_v_total_kT": -0.15, "efflux_risk": "LOW", "lyso_risk": "LOW", "kpuu_ml": 1.0, "ci_low": 0.5, "ci_high": 1.8 },
+  { "name": "Example 6: a ratio outside its range is clamped", "pbpk_kpuu": 0.5, "fu_ratio": 25, "dlvo_v_total_kT": -0.03, "efflux_risk": "MODERATE", "lyso_risk": "LOW", "kpuu_ml": 0.8, "ci_low": 0.4, "ci_high": 1.4 },
+  { "name": "Example 7: no machine-learning estimate", "pbpk_kpuu": 0.35, "fu_ratio": 1.1, "dlvo_v_total_kT": -0.04, "efflux_risk": "MODERATE", "lyso_risk": "LOW" }
+]

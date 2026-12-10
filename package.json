@@ -1,0 +1,19 @@
+{
+  "name": "score-waterfall",
+  "version": "1.0.0",
+  "description": "A web component that shows how a physics-informed hybrid score is built, step by step: the permeability estimate, each multiplicative modifier, the plausibility ceiling, and the 60/40 blend with a machine-learning estimate, as a waterfall on a logarithmic or linear scale.",
+  "type": "module",
+  "main": "src/score-waterfall.js",
+  "exports": {
+    ".": "./src/score-waterfall.js",
+    "./core": "./src/core.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Muhammad Talaat",
+  "repository": "github:mohamedtalaat-gif/score-waterfall",
+  "keywords": ["web-component", "waterfall", "blood-brain-barrier", "kpuu", "cheminformatics"]
+}

@@ -1,0 +1,537 @@
+{
+ "weights": {
+  "physics": 0.6,
+  "ml": 0.4
+ },
+ "ceiling": 5.0,
+ "classes": {
+  "high": 0.3,
+  "moderate": 0.1
+ },
+ "compounds": [
+  {
+   "name": "caffeine",
+   "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+   "pbpk_kpuu": 0.0005,
+   "fu_ratio": 1.0199,
+   "dlvo_v_total_kT": 0.054,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.0003,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 1.0,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0002,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0802,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6002,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4002,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "diazepam",
+   "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",
+   "pbpk_kpuu": 0.2056,
+   "fu_ratio": 1.0886,
+   "dlvo_v_total_kT": -0.059,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.1339,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 1.0,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0803,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.1603,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.6803,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4803,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "morphine",
+   "smiles": "CN1CC[C@]23[C@@H]4Oc5c(O)ccc(C[C@@H]1[C@@H]2C=C[C@@H]4O)c53",
+   "pbpk_kpuu": 0.0109,
+   "fu_ratio": 1.016,
+   "dlvo_v_total_kT": 0.0172,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.003,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0018,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0818,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6018,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4018,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "haloperidol",
+   "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+   "pbpk_kpuu": 0.8132,
+   "fu_ratio": 1.1769,
+   "dlvo_v_total_kT": -0.0872,
+   "efflux_risk": "HIGH",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.1072,
+   "pgp_penalty": 0.25,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0643,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.1443,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.6643,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4643,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "fluoxetine",
+   "smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+   "pbpk_kpuu": 1.3277,
+   "fu_ratio": 1.4043,
+   "dlvo_v_total_kT": -0.1004,
+   "efflux_risk": "HIGH",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.2087,
+   "pgp_penalty": 0.25,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.1252,
+     "class": "MODERATE"
+    },
+    "0.2": {
+     "hybrid": 0.2052,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.7252,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.5252,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "imipramine",
+   "smiles": "CN(C)CCCN1c2ccccc2CCc2ccccc21",
+   "pbpk_kpuu": 0.9936,
+   "fu_ratio": 1.2362,
+   "dlvo_v_total_kT": -0.0946,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.3301,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.1981,
+     "class": "MODERATE"
+    },
+    "0.2": {
+     "hybrid": 0.2781,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.7981,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.5981,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "carbamazepine",
+   "smiles": "NC(=O)N1c2ccccc2C=Cc2ccccc21",
+   "pbpk_kpuu": 0.1794,
+   "fu_ratio": 1.1652,
+   "dlvo_v_total_kT": -0.0565,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.0563,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0338,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.1138,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.6338,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4338,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "loperamide",
+   "smiles": "CN(C)C(=O)C(CCN1CCC(O)(c2ccc(Cl)cc2)CC1)(c1ccccc1)c1ccccc1",
+   "pbpk_kpuu": 1.7139,
+   "fu_ratio": 1.0955,
+   "dlvo_v_total_kT": -0.1171,
+   "efflux_risk": "HIGH",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.21,
+   "pgp_penalty": 0.25,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.126,
+     "class": "MODERATE"
+    },
+    "0.2": {
+     "hybrid": 0.206,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.726,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.526,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "atenolol",
+   "smiles": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",
+   "pbpk_kpuu": 0.0018,
+   "fu_ratio": 1.0132,
+   "dlvo_v_total_kT": 0.0544,
+   "efflux_risk": "HIGH",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.0002,
+   "pgp_penalty": 0.25,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0001,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0801,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6001,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4001,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "levodopa",
+   "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O",
+   "pbpk_kpuu": 0.0006,
+   "fu_ratio": 1.0194,
+   "dlvo_v_total_kT": 0.0645,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.0002,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0001,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0801,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6001,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4001,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "phenytoin",
+   "smiles": "O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1",
+   "pbpk_kpuu": 0.0184,
+   "fu_ratio": 1.0289,
+   "dlvo_v_total_kT": -0.0087,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.0051,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0031,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0831,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6031,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4031,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "dopamine",
+   "smiles": "NCCc1ccc(O)c(O)c1",
+   "pbpk_kpuu": 0.0031,
+   "fu_ratio": 1.0302,
+   "dlvo_v_total_kT": 0.0251,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.0009,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.45,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.0005,
+     "class": "LOW"
+    },
+    "0.2": {
+     "hybrid": 0.0805,
+     "class": "LOW"
+    },
+    "1.5": {
+     "hybrid": 0.6005,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.4005,
+     "class": "HIGH"
+    }
+   }
+  },
+  {
+   "name": "ibuprofen",
+   "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
+   "pbpk_kpuu": 0.152,
+   "fu_ratio": 1.1384,
+   "dlvo_v_total_kT": -0.0432,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.1727,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0,
+   "blend": {
+    "0.0": {
+     "hybrid": 0.1036,
+     "class": "MODERATE"
+    },
+    "0.2": {
+     "hybrid": 0.1836,
+     "class": "MODERATE"
+    },
+    "1.5": {
+     "hybrid": 0.7036,
+     "class": "HIGH"
+    },
+    "6.0": {
+     "hybrid": 2.5036,
+     "class": "HIGH"
+    }
+   }
+  }
+ ],
+ "edge": [
+  {
+   "label": "fu clamped high",
+   "pbpk_kpuu": 0.2,
+   "fu_ratio": 50.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 2.0,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "fu clamped low",
+   "pbpk_kpuu": 0.2,
+   "fu_ratio": 0.001,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.002,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "ceiling",
+   "pbpk_kpuu": 3.0,
+   "fu_ratio": 4.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 5.0,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "nan pbpk",
+   "pbpk_kpuu": null,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.05,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "nan fu",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": null,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.4,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "nan dlvo",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": null,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.4,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "attractive dlvo",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": -2.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.3619,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "repulsive dlvo",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 2.0,
+   "efflux_risk": "LOW",
+   "lyso_risk": "LOW",
+   "kpuu_physics": 0.4,
+   "pgp_penalty": 1.0,
+   "lyso_penalty": 1.0
+  },
+  {
+   "label": "all penalties",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "HIGH",
+   "lyso_risk": "HIGH",
+   "kpuu_physics": 0.045,
+   "pgp_penalty": 0.25,
+   "lyso_penalty": 0.45
+  },
+  {
+   "label": "moderate",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "MODERATE",
+   "lyso_risk": "MODERATE",
+   "kpuu_physics": 0.18,
+   "pgp_penalty": 0.6,
+   "lyso_penalty": 0.75
+  },
+  {
+   "label": "unknown labels",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "UNKNOWN",
+   "lyso_risk": "UNKNOWN",
+   "kpuu_physics": 0.272,
+   "pgp_penalty": 0.8,
+   "lyso_penalty": 0.85
+  },
+  {
+   "label": "odd labels",
+   "pbpk_kpuu": 0.4,
+   "fu_ratio": 1.0,
+   "dlvo_v_total_kT": 0.0,
+   "efflux_risk": "weird",
+   "lyso_risk": "weird",
+   "kpuu_physics": 0.272,
+   "pgp_penalty": 0.8,
+   "lyso_penalty": 0.85
+  }
+ ]
+}
